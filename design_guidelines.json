@@ -1,0 +1,181 @@
+{
+  "identity": {
+    "name": "E1",
+    "archetype": "Electric & Neon",
+    "vibe": "Futuristic, High-Frequency Trading, Dark Matter",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "heading_font": "Chivo",
+    "mono_font": "JetBrains Mono",
+    "import_url": "https://fonts.googleapis.com/css2?family=Chivo:wght@300;400;700;900&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap",
+    "tailwind_config": {
+      "sans": ["Manrope", "sans-serif"],
+      "heading": ["Chivo", "sans-serif"],
+      "mono": ["JetBrains Mono", "monospace"]
+    },
+    "usage": {
+      "h1": "font-heading font-black tracking-tighter text-5xl md:text-7xl uppercase",
+      "h2": "font-heading font-bold tracking-tight text-3xl md:text-5xl",
+      "body": "font-sans text-base leading-relaxed text-muted-foreground",
+      "data": "font-mono text-sm tracking-wide text-primary"
+    }
+  },
+  "colors": {
+    "palette_name": "Neon Void",
+    "css_variables": {
+      "root": {
+        "background": "0 0% 100%",
+        "foreground": "240 10% 3.9%",
+        "card": "0 0% 100%",
+        "card-foreground": "240 10% 3.9%",
+        "popover": "0 0% 100%",
+        "popover-foreground": "240 10% 3.9%",
+        "primary": "240 5.9% 10%",
+        "primary-foreground": "0 0% 98%",
+        "secondary": "240 4.8% 95.9%",
+        "secondary-foreground": "240 5.9% 10%",
+        "muted": "240 4.8% 95.9%",
+        "muted-foreground": "240 3.8% 46.1%",
+        "accent": "240 4.8% 95.9%",
+        "accent-foreground": "240 5.9% 10%",
+        "destructive": "0 84.2% 60.2%",
+        "destructive-foreground": "0 0% 98%",
+        "border": "240 5.9% 90%",
+        "input": "240 5.9% 90%",
+        "ring": "240 10% 3.9%",
+        "radius": "0.5rem"
+      },
+      "dark": {
+        "background": "240 10% 3.9%",
+        "foreground": "0 0% 98%",
+        "card": "240 10% 5%",
+        "card-foreground": "0 0% 98%",
+        "popover": "240 10% 3.9%",
+        "popover-foreground": "0 0% 98%",
+        "primary": "180 100% 50%",
+        "primary-foreground": "240 5.9% 10%",
+        "secondary": "270 100% 60%",
+        "secondary-foreground": "0 0% 98%",
+        "muted": "240 3.7% 15.9%",
+        "muted-foreground": "240 5% 64.9%",
+        "accent": "120 100% 50%",
+        "accent-foreground": "0 0% 98%",
+        "destructive": "340 100% 50%",
+        "destructive-foreground": "0 0% 98%",
+        "border": "240 3.7% 15.9%",
+        "input": "240 3.7% 15.9%",
+        "ring": "180 100% 50%"
+      }
+    },
+    "usage_rules": {
+      "primary": "Use Neon Cyan (#00F0FF) for main CTAs and active states.",
+      "secondary": "Use Electric Purple (#7000FF) for AI/ML predictions and magic moments.",
+      "accent": "Use Laser Green (#39FF14) strictly for positive financial data.",
+      "destructive": "Use Cyber Red (#FF003C) for negative trends and dangerous actions.",
+      "background": "Deep Void Black (#050505). Never use pure black #000000."
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "style": "Crystal Glass",
+      "classes": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.2)]"
+    },
+    "gradients": {
+      "glow": "bg-gradient-to-r from-primary/20 to-secondary/20 blur-3xl opacity-30",
+      "text": "bg-clip-text text-transparent bg-gradient-to-r from-white via-white to-white/50"
+    },
+    "borders": {
+      "tracing_beam": "relative rounded-xl border border-white/10 overflow-hidden before:absolute before:inset-0 before:-translate-x-full before:animate-[shimmer_2s_infinite] before:bg-gradient-to-r before:from-transparent before:via-white/10 before:to-transparent"
+    }
+  },
+  "layout_strategies": {
+    "marketing": {
+      "grid": "The Tetris Grid",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+      "rules": [
+        "Hero: col-span-full md:col-span-8 row-span-2",
+        "Feature: col-span-4 row-span-1",
+        "Visual: col-span-4 row-span-2",
+        "Never fill 100% of the grid perfectly."
+      ]
+    },
+    "dashboard": {
+      "grid": "The Control Room",
+      "classes": "grid grid-cols-1 md:grid-cols-4 gap-4",
+      "rules": [
+        "Summary: col-span-1",
+        "Main Chart: col-span-2 row-span-2 or col-span-3",
+        "Feed: col-span-1 row-span-2",
+        "Use h-full on children to stretch."
+      ]
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all duration-300 font-bold tracking-wide uppercase text-xs",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 shadow-[0_0_20px_rgba(112,0,255,0.3)]"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:border-primary/50 transition-colors duration-300",
+      "glass": "bg-black/40 backdrop-blur-md border border-white/10"
+    },
+    "charts": {
+      "library": "Recharts (via Shadcn)",
+      "style": "Use gradients in 'defs'. Stroke width 2px. Dot r=4 on active.",
+      "colors": ["#00F0FF", "#7000FF", "#39FF14", "#FF003C"]
+    }
+  },
+  "image_urls": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1639152201720-5e536d254d81?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGJsb2NrY2hhaW4lMjBuZXR3b3JrJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY1NTQyMjgwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "3D Ethereum network dark illustration",
+        "category": "hero_bg"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1748525874503-7ed3db0ccccf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGJsb2NrY2hhaW4lMjBuZXR3b3JrJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY1NTQyMjgwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Geometric mirror structure, infinite space",
+        "category": "abstract_bg"
+      }
+    ],
+    "crypto_assets": [
+      {
+        "url": "https://images.unsplash.com/photo-1628847351200-a0abd12f2e7b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxiaXRjb2luJTIwZXRoZXJldW0lMjBsaXRlY29pbiUyMGdsb3dpbmclMjAzZHxlbnwwfHx8fDE3NjU1NDIyODF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Ethereum coins on green stones",
+        "category": "asset_icon"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1642675989245-bf821ab2bd94?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxiaXRjb2luJTIwZXRoZXJldW0lMjBsaXRlY29pbiUyMGdsb3dpbmclMjAzZHxlbnwwfHx8fDE3NjU1NDIyODF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Gold coin on black table",
+        "category": "asset_icon"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts import to index.css immediately.",
+    "2. OVERRIDE CSS VARS: Replace the contents of index.css :root and .dark with the provided values.",
+    "3. TAILWIND CONFIG: Update tailwind.config.js to include the new font families (Chivo, Manrope, JetBrains Mono).",
+    "4. USE SHADCN: Use Shadcn components for all interactive elements (Forms, Dialogs, Dropdowns) but style them with the 'glass' or 'default' card styles defined above.",
+    "5. CHARTS: When building the ML Predictions page, use Recharts. Ensure the 'Predicted' line is dashed and the 'Historical' line is solid.",
+    "6. AUTH PAGES: Make them immersive. Use one of the 'hero_backgrounds' as a full-screen backdrop with a glassmorphism login card centered.",
+    "7. DASHBOARD: Use the 'Control Room' grid. It must be dense. No wasted space.",
+    "8. DATA-TESTID: Add data-testid to every button, input, and link."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for text unless it's a large heading.",
+    "Do not use generic centered layouts.",
+    "Always add hover states: hover:text-primary or hover:border-primary.",
+    "Use 'sonner' for toasts.",
+    "Export components as named exports.",
+    "Export pages as default exports."
+  ]
+}
